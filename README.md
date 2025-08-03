@@ -46,7 +46,7 @@ Feel free to reach out or connect:
 
 - 🌍 **Website**: [sowravhasan.github.io](https://sowrav-hasan.github.io)
 - 💼 **LinkedIn**: [linkedin.com/in/sowravhasan](https://linkedin.com/in/sowravhasan)
-- 📩 **Email**: your.email@example.com
+- 📩 **Email**: sowravhasan101@gmail.com
 
 ---
 
